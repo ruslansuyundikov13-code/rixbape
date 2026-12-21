@@ -20,8 +20,17 @@ a{display:block;margin:32px 0;padding:16px;border-radius:14px;background:#ffc83d
 <h1>Telegram Stars по лучшим ценам</h1>
 <p>Быстрое и удобное пополнение. Купить Telegram Stars дёшево и без лишних комиссий. Моментальная доставка.</p>
 <p>⚡ Быстро, надёжно и выгодно.</p>
-<a href="https://t.me/RIX_Bape_bot">Заказать в Telegram</a>
+<a href="https://t.me/roflanFP">Заказать в Telegram</a>
 <p>Работаем только в Узбекистане 🇺🇿</p>
-</main>
+</main><script src="https://telegram.org/js/telegram-web-app.js"></script>
+<script>
+document.querySelector('a').onclick = function (e) {
+  var t = window.Telegram && Telegram.WebApp;
+  if (t && t.initData) {
+    e.preventDefault();
+    t.openTelegramLink(this.href);
+  }
+};
+</script>
 </body>
 </html>
